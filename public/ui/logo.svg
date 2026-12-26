@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 124 25">
+  <title>BRUNO PROVIPS</title>
+  <defs>
+    <linearGradient id="steel" x2="0%" y2="100%">
+      <stop stop-color="#fffcef"/><stop offset=".45" stop-color="#e0f8ff"/>
+      <stop offset=".46" stop-color="#91d2fa"/><stop offset="1" stop-color="#5979c3"/>
+    </linearGradient>
+    <linearGradient id="gold" x2="0%" y2="100%">
+      <stop stop-color="#fffae4"/><stop offset=".24" stop-color="#ffdf68"/>
+      <stop offset=".48" stop-color="#ffef9a"/><stop offset=".49" stop-color="#ffa91e"/>
+      <stop offset="1" stop-color="#e56b18"/>
+    </linearGradient>
+    <path id="B" fill-rule="evenodd" d="M0 0H7V1H8V5H7V7H8V11H7V12H0ZM3 2.5V5H5V2.5ZM3 7V9.5H5V7Z"/>
+    <path id="R" fill-rule="evenodd" d="M0 0H7V1H8V7H6.5V8H7.3V9.5H8.3V12H5V10H4.4V8.5H3V12H0ZM3 2.5V5.5H5V2.5Z"/>
+    <path id="U" d="M0 0H3V9H5V0H8V11H7V12H1V11H0Z"/>
+    <path id="N" d="M0 0H3L5 5V0H8V12H5L3 7V12H0Z"/>
+    <path id="O" fill-rule="evenodd" d="M1 0H7V1H8V11H7V12H1V11H0V1H1ZM3 3V9H5V3Z"/>
+    <path id="P" fill-rule="evenodd" d="M0 0H7V1H8V7H7V8H3V12H0ZM3 3V5H5V3Z"/>
+    <path id="V" d="M0 0H3L4 8L5 0H8L6 12H2Z"/>
+    <path id="I" d="M0 0H3.5V12H0Z"/>
+    <path id="S" d="M1 0H8V3H3V4.5H7V5.5H8V11H7V12H0V9H5V7.5H1V6.5H0V1H1Z"/>
+    <g id="bruno">
+      <use href="#B"/><use href="#R" x="9"/><use href="#U" x="18.5"/>
+      <use href="#N" x="27.5"/><use href="#O" x="36.5"/>
+    </g>
+    <g id="provips">
+      <use href="#P" x="49"/><use href="#R" x="58"/><use href="#O" x="67.5"/>
+      <use href="#V" x="76.5"/><use href="#I" x="85.5"/><use href="#P" x="90"/>
+      <use href="#S" x="99"/>
+    </g>
+  </defs>
+  <path d="M11 2.5H110L121 10.5L113 18.5L72 18.5L62 23L52 18.5H11L3 10.5Z"
+        fill="#211332" stroke="#120d25" stroke-width="2.1"/>
+  <path d="M11 2.5H110L121 10.5L113 18.5L72 18.5L62 23L52 18.5H11L3 10.5Z"
+        fill="none" stroke="#bd7736" stroke-width=".66"/>
+  <path d="M7 10.5L10 8L12 10.5L9 13ZM113 10.5L116 8L118 10.5L115 13ZM59.5 20.25L62 18.3L64.5 20.25L62 22Z"
+        fill="#ffcf67"/>
+  <path d="M89 4L91 1L94 1L93 3L97 3L92 7L93 4Z" fill="#ffebba"/>
+  <g transform="translate(14.5 4) skewX(-11) scale(.93)">
+    <g stroke="#170e2a" stroke-width="1.4" stroke-linejoin="round" paint-order="stroke fill">
+      <use href="#bruno" fill="#343a74" y="2"/>
+      <use href="#provips" fill="#984722" y="2"/>
+      <use href="#bruno" fill="url(#steel)"/>
+      <use href="#provips" fill="url(#gold)"/>
+    </g>
+  </g>
+</svg>

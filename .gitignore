@@ -1,0 +1,11 @@
+node_modules/
+dist/
+tmp/
+playwright-report/
+test-results/
+*.local
+.env
+.env.*
+!.env.example
+/*.zip
+/public/*.zip

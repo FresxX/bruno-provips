@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#16152f" />
+    <meta name="description" content="Entrena con Bruno o Monstruo, derrota a los jefes de ocho mundos y gana el Trofeo del Infinito." />
+    <link rel="icon" href="/ui/glove.png" />
+    <title>BRUNO PROVIPS</title>
+  </head>
+  <body>
+    <main id="game" aria-label="BRUNO PROVIPS">
+      <div id="world"></div>
+      <div id="hud" hidden>
+        <img id="logo" src="/ui/logo.svg" alt="BRUNO PROVIPS" />
+        <div id="region" class="outlined"></div>
+        <section id="welcome" aria-label="Cómo empezar" hidden>
+          <strong>¡Vamos a jugar!</strong>
+          <ol>
+            <li><img src="/ui/weight.png" alt="">Entrena</li>
+            <li><img src="/ui/glove.png" alt="">Rompe muros</li>
+            <li><img src="/ui/coin.png" alt="">Mejora en la tienda</li>
+          </ol>
+          <button type="button" class="purchase blue" id="welcome-ok">¡A jugar!</button>
+        </section>
+        <div class="stats">
+          <div class="counter embossed" id="strength" title="Fuerza · Cada nivel otorga fuerza extra">
+            <img src="/ui/force.png" alt="Fuerza" />
+            <span id="force"></span>
+            <span id="level"></span><i id="xp"></i>
+          </div>
+          <div class="counter embossed" id="money"><img src="/ui/coin.png" alt="Monedas" /><span id="coins"></span></div>
+        </div>
+        <div id="tools">
+          <button type="button" class="tile" id="audio" aria-label="Sonido"><img alt="" src="/ui/sound.png" /></button>
+          <button type="button" class="tile" id="settings" title="Pausa y ajustes (Esc)" aria-label="Pausa y ajustes"><img alt="" src="/ui/settings.png" /></button>
+        </div>
+        <button id="wardrobe" type="button" class="tile" title="Ropa y cofres">
+          <span aria-hidden="true">★</span> Vestuario <b hidden></b>
+        </button>
+        <section id="chest-offer" aria-label="Cofre ganado" hidden>
+          <div class="treasure" aria-hidden="true"><i></i><b></b></div>
+          <div>
+            <p role="status">¡Tienes un cofre!</p>
+            <button type="button" class="purchase orange" id="open-earned-chest">Abrir cofre</button>
+            <button type="button" id="chest-later">Luego</button>
+          </div>
+        </section>
+        <div id="target" class="outlined">
+          <div id="material"></div>
+          <div id="health" role="meter" aria-label="Resistencia" aria-valuemin="0"><i id="life"></i><span id="hp"></span></div>
+          <div id="requirements">
+            <span id="need-force"><img src="/ui/force.png" alt=""><b></b></span>
+            <span id="need-fist"><img src="/ui/glove.png" alt=""><b></b></span>
+          </div>
+          <div id="boss-cue" hidden></div>
+        </div>
+        <button id="weight" class="embossed" title="Mejorar pesas"><span id="kg"></span><b>+</b></button>
+        <div id="arrow" aria-hidden="true"><i></i></div>
+        <div class="soil"></div>
+        <div class="actions">
+          <div id="timing" title="Pulsa en la zona verde para conseguir un perfecto">
+            <div class="track"><div id="sweet"></div><div id="cursor"></div></div>
+          </div>
+          <button type="button" id="train" class="command blue" aria-keyshortcuts="A">
+            <img src="/ui/weight.png" alt="" /><span class="outlined">Entrenar</span><kbd>A</kbd>
+          </button>
+          <button type="button" id="hit" class="command orange" aria-keyshortcuts="D">
+            <img src="/ui/glove.png" alt="" /><span class="outlined">Golpear</span><kbd>D</kbd>
+            <i id="recovery"></i>
+          </button>
+        </div>
+        <button id="shop" title="Tienda (T)" class="outlined"><img alt="" src="/art/shop.png" /><span>Tienda</span></button>
+        <div id="inventory" aria-label="Pociones"></div>
+        <div id="notice" role="status" hidden></div>
+        <div id="record-toast" role="status" hidden></div>
+      </div>
+      <div id="loading" role="status">Cargando…</div>
+      <dialog id="modal" aria-labelledby="modal-heading"></dialog>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
